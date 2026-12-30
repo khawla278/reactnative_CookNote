@@ -140,8 +140,4 @@ L'APK généré se trouve dans : `android/app/build/outputs/apk/release/app-rele
 
 ---
 
-## Conventions Git
 
-- **Branches par fonctionnalité** conservées dans l'historique (fusionnées dans `main` via Merge / Pull Request sans squash global ni `push --force`).
-- **Conventional Commits** : `feat:`, `fix:`, `refactor:`, `style:`, `test:`, `docs:`, `chore:`.
-- `.gitignore` propre (pas de `node_modules/`, dossiers de build ni clés privées).
