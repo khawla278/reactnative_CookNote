@@ -126,21 +126,7 @@ L'APK généré se trouve dans : `android/app/build/outputs/apk/release/app-rele
 
 ---
 
-## Captures d'écran
 
-> *À compléter avant la remise finale (ajouter les fichiers dans `docs/screenshots/`).*
-
-| Écran | Aperçu |
-| --- | --- |
-| Connexion / Inscription | *à ajouter* |
-| Découvrir & filtres | *à ajouter* |
-| Détail recette & QR code | *à ajouter* |
-| Mes recettes & formulaire | *à ajouter* |
-| Liste de courses (`Par recette` / `Fusionnée`) | *à ajouter* |
-| Carnet & scan QR | *à ajouter* |
-| Panneau Profil & Paramètres | *à ajouter* |
-
----
 
 ## Répartition des tâches (binôme)
 
